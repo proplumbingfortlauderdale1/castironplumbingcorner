@@ -1,0 +1,40 @@
+site_name: Cast Iron Plumbing Corner
+site_description: "Plain guides to older cast iron drain lines in Fort Lauderdale: warning signs, camera inspection, lining versus replacement and a cost comparison."
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: readthedocs
+  custom_dir: overrides
+  navigation_depth: 2
+  titles_only: true
+  sticky_navigation: true
+  collapse_navigation: false
+  locale: en
+
+nav:
+  - Home: index.md
+  - Cast Iron Guide: older-cast-iron-drain-lines-signs-of-trouble-and-your-options.md
+  - Warning Signs: slow-drains-odor-and-rust-staining-what-each-sign-can-mean.md
+  - Camera Inspection: camera-inspection-of-cast-iron-drains-what-to-ask-and-what-you-see.md
+  - Lining vs Replacing: lining-versus-replacement-versus-partial-repipe-compared.md
+  - Cost Comparison: lining-vs-replacement-cost-comparison.md
+  - About: about.md
+  - Contact: contact.md
+  - Privacy and Disclaimer: privacy.md
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: false
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/site.js
+
+copyright: "&copy; 2026 Cast Iron Plumbing Corner. All rights reserved."
